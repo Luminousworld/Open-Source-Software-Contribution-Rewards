@@ -228,7 +228,6 @@
     (ok contribution-id)
   )
 )
-
 ;; Verify contribution and distribute reward (by project maintainer)
 (define-public (verify-contribution (contribution-id uint))
   (let
