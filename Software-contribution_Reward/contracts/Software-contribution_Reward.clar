@@ -56,7 +56,6 @@
     timestamp: uint
   }
 )
-
 ;; Project maintainers (who can verify contributions)
 (define-map project-maintainers
   { project-id: (string-ascii 64), maintainer: principal }
