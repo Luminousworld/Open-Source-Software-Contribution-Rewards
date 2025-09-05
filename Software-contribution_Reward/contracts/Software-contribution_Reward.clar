@@ -125,7 +125,6 @@
 )
 
 ;; Public functions
-
 ;; Register a new open source project
 (define-public (register-project (project-id (string-ascii 64)) (name (string-ascii 128)) (description (string-ascii 256)))
   (let
