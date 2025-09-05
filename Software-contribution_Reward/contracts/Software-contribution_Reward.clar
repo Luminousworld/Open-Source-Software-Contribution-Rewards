@@ -163,7 +163,6 @@
     (ok true)
   )
 )
-
 ;; Submit a contribution (by contributor)
 (define-public (submit-contribution 
   (project-id (string-ascii 64))
