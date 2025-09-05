@@ -307,7 +307,6 @@
     (ok amount)
   )
 )
-
 ;; Update reward rate (only contract owner)
 (define-public (set-reward-rate (new-rate uint))
   (begin
