@@ -315,7 +315,6 @@
     (ok new-rate)
   )
 )
-
 ;; Deactivate project (only project owner)
 (define-public (deactivate-project (project-id (string-ascii 64)))
   (let
