@@ -149,7 +149,6 @@
     (ok project-id)
   )
 )
-
 ;; Add maintainer to project (only project owner)
 (define-public (add-maintainer (project-id (string-ascii 64)) (maintainer principal))
   (let
