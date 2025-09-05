@@ -61,7 +61,6 @@
   { project-id: (string-ascii 64), maintainer: principal }
   { authorized: bool }
 )
-
 ;; Governance tokens for contributors
 (define-map governance-tokens
   { holder: principal }
