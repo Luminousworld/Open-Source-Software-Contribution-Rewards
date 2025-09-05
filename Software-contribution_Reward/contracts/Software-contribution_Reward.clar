@@ -298,7 +298,6 @@
     (ok reward-amount)
   )
 )
-
 ;; Fund the reward pool (by anyone)
 (define-public (fund-reward-pool (amount uint))
   (begin
